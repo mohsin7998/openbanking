@@ -1,0 +1,4 @@
+com/openbanking/identity/repository/IdentityUserRepository.class
+com/openbanking/identity/domain/IdentityUser.class
+com/openbanking/identity/domain/AccountStatus.class
+com/openbanking/identity/IdentityServiceApplication.class

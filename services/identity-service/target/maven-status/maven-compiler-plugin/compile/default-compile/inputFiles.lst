@@ -1,0 +1,4 @@
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/IdentityServiceApplication.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/domain/AccountStatus.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/domain/IdentityUser.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/repository/IdentityUserRepository.java
