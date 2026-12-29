@@ -13,7 +13,6 @@ classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-st
 classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-jackson/4.2.0/spring-boot-jackson-4.2.0.jar	82508:1795110948000
 classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat/4.2.0/spring-boot-starter-tomcat-4.2.0.jar	4763:1795110960000
 classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-starter-tomcat-runtime/4.2.0/spring-boot-starter-tomcat-runtime-4.2.0.jar	4743:1795110960000
-classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-web-server/4.2.0/spring-boot-web-server-4.2.0.jar	185845:1795110962000
 classpath:/home/codespace/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/11.0.27/tomcat-embed-core-11.0.27.jar	3656521:1791311712000
 classpath:/home/codespace/.m2/repository/org/apache/tomcat/embed/tomcat-embed-websocket/11.0.27/tomcat-embed-websocket-11.0.27.jar	291822:1791311722000
 classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-tomcat/4.2.0/spring-boot-tomcat-4.2.0.jar	134445:1795110962000
@@ -76,5 +75,8 @@ classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-fl
 classpath:/home/codespace/.m2/repository/org/flywaydb/flyway-database-postgresql/12.11.0/flyway-database-postgresql-12.11.0.jar	50806:1783590706000
 classpath:/home/codespace/.m2/repository/org/flywaydb/flyway-core/12.11.0/flyway-core-12.11.0.jar	809726:1783590707000
 classpath:/home/codespace/.m2/repository/tools/jackson/core/jackson-databind/3.1.8/jackson-databind-3.1.8.jar	1958993:1792283187000
-classpath:/home/codespace/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar	82104:1768776434000
 classpath:/home/codespace/.m2/repository/tools/jackson/core/jackson-core/3.1.8/jackson-core-3.1.8.jar	606159:1792282565000
+classpath:/home/codespace/.m2/repository/org/springframework/security/spring-security-crypto/7.2.0/spring-security-crypto-7.2.0.jar	118834:1795101731000
+classpath:/home/codespace/.m2/repository/org/springframework/boot/spring-boot-web-server/4.2.0/spring-boot-web-server-4.2.0.jar	185845:1795110962000
+classpath:/home/codespace/.m2/repository/io/jsonwebtoken/jjwt-api/0.12.6/jjwt-api-0.12.6.jar	140285:1718999590000
+classpath:/home/codespace/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.21/jackson-annotations-2.21.jar	82104:1768776434000

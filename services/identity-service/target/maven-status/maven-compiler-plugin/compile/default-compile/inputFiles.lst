@@ -1,4 +1,13 @@
 /workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/IdentityServiceApplication.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/api/IdentityController.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/api/dto/ApiErrorResponse.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/api/dto/IdentityResponse.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/api/dto/RegisterIdentityRequest.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/config/PasswordEncoderConfig.java
 /workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/domain/AccountStatus.java
 /workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/domain/IdentityUser.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/exception/EmailAlreadyRegisteredException.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/exception/GlobalExceptionHandler.java
 /workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/repository/IdentityUserRepository.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/security/JwtService.java
+/workspaces/openbanking/services/identity-service/src/main/java/com/openbanking/identity/service/IdentityService.java
